@@ -1,0 +1,9 @@
+=== Predictive GRU Aggregated Results ===
+Scenario:    NO_DD
+Window Size: 312
+Concepts:    5
+--------------------------------------
+Average F1:    0.3201
+Average AUROC: 0.3527
+Average TPR:   0.7848
+Average FPR:   0.7906

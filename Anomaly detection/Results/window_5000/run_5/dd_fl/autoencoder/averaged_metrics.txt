@@ -1,0 +1,9 @@
+=== Autoencoder Aggregated Results ===
+Scenario:    DD_FL
+Window Size: 5000
+Concepts:    5
+--------------------------------------
+Average F1:    0.8793
+Average AUROC: 0.9181
+Average TPR:   0.8750
+Average FPR:   0.0421

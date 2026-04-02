@@ -1,0 +1,9 @@
+=== Mahalanobis Aggregated Results ===
+Scenario:    DD
+Window Size: 2500
+Concepts:    5
+--------------------------------------
+Average F1:    0.5002
+Average AUROC: 0.8538
+Average TPR:   0.9117
+Average FPR:   0.5818

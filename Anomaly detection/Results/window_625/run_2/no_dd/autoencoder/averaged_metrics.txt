@@ -1,0 +1,9 @@
+=== Autoencoder Aggregated Results ===
+Scenario:    NO_DD
+Window Size: 625
+Concepts:    5
+--------------------------------------
+Average F1:    0.3408
+Average AUROC: 0.4221
+Average TPR:   0.8191
+Average FPR:   0.8493

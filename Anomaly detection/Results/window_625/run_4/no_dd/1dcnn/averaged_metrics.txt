@@ -1,0 +1,9 @@
+=== 1D-CNN Aggregated Results ===
+Scenario:    NO_DD
+Window Size: 625
+Concepts:    5
+--------------------------------------
+Average F1:    0.3407
+Average AUROC: 0.3051
+Average TPR:   0.8280
+Average FPR:   0.9049
